@@ -1,0 +1,11 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+pydantic==2.11.7
+pydantic-settings==2.10.1
+python-frontmatter==1.1.0
+networkx==3.5
+scikit-learn==1.7.1
+numpy==2.3.2
+pytest==8.4.1
+httpx==0.28.1
+python-dotenv==1.1.1
