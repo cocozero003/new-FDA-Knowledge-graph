@@ -1,6 +1,6 @@
 ---
 access_level: internal
-approval_status: approved
+approval_status: draft
 owner_unit: OSSC
 status: active
 type: faq
